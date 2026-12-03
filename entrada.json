@@ -1,0 +1,89 @@
+{
+  "resourceType": "ValueSet",
+  "id": "BRIdentidadeGenero",
+  "url": "https://terminologia.saude.gov.br/fhir/ValueSet/BRIdentidadeGenero",
+  "version": "HEAD",
+  "name": "BRIdentidadeGenero",
+  "title": "BRIdentidadeGenero",
+  "status": "active",
+  "experimental": false,
+  "immutable": false,
+  "description": null,
+  "publisher": "MS",
+  "language": null,
+  "meta": {
+    "lastUpdated": "2026-05-15T17:44:41.562Z"
+  },
+  "compose": {
+    "include": [
+      {
+        "system": "https://terminologia.saude.gov.br/fhir/CodeSystem/BRIdentidadeGenero",
+        "concept": [
+          {
+            "code": "nao_declarar",
+            "designation": [
+              {
+                "language": "pt",
+                "value": "Prefiro não declarar"
+              }
+            ]
+          },
+          {
+            "code": "nao-binario",
+            "designation": [
+              {
+                "language": "pt",
+                "value": "Pessoa não binária"
+              }
+            ]
+          },
+          {
+            "code": "travesti",
+            "designation": [
+              {
+                "language": "pt",
+                "value": "Travesti"
+              }
+            ]
+          },
+          {
+            "code": "mulher-transgenero",
+            "designation": [
+              {
+                "language": "pt",
+                "value": "Mulher transgênero"
+              }
+            ]
+          },
+          {
+            "code": "homem-transgenero",
+            "designation": [
+              {
+                "language": "pt",
+                "value": "Homem transgênero"
+              }
+            ]
+          },
+          {
+            "code": "homem-cisgenero",
+            "designation": [
+              {
+                "language": "pt",
+                "value": "Homem cisgênero"
+              }
+            ]
+          },
+          {
+            "code": "mulher-cisgenero",
+            "designation": [
+              {
+                "language": "pt",
+                "value": "Mulher cisgênero"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

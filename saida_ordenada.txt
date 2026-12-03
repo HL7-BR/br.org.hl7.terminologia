@@ -1,0 +1,7 @@
+* #homem-cisgenero "Homem cisgênero"
+* #homem-transgenero "Homem transgênero"
+* #mulher-cisgenero "Mulher cisgênero"
+* #mulher-transgenero "Mulher transgênero"
+* #nao-binario "Pessoa não binária"
+* #nao_declarar "Prefiro não declarar"
+* #travesti "Travesti"
