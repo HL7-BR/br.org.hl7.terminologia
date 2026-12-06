@@ -45,5 +45,7 @@ Title: "BRPapelProblemaDiagnostico"
 * ^property[=].type = #boolean
 * ^extension.url = "http://fhir.org/FHIRsmith/StructureDefinition/ocl-codesystem"
 * ^extension.valueBoolean = true
-* ^content = #not-present
+* ^content = #complete
 * ^meta.lastUpdated = "2026-07-24T16:02:52.008Z"
+* #NAD "Diagnóstico não presente na admissão"
+* #UNK "Desconhecido"
